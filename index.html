@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Curds</title>
+</head>
+<body class="body">
+     <div class="curds">
+        <!--start the header-->
+        <div class="head">
+            <h1>CRUDS</h1>
+            <h3>PRODUCT MANAGEMENT SYSTEM</h3>
+        </div>
+        <!--End the header-->
+        
+        <!--start the input-->
+        <div class="input">
+            <input type="text" placeholder="title" id="title">
+            <div class="price">
+                <input onkeyup="getTotal()" type="number" id="price" placeholder="price">
+                <input onkeyup="getTotal()" type="number" id="taxes" placeholder="taxes">
+                <input onkeyup="getTotal()" type="number" id="ads" placeholder="ads">
+                <input onkeyup="getTotal()" type="number" id="discount" placeholder="discount">
+                <small id="total"></small>
+            </div>
+            <input type="number" placeholder="count" id="count">
+            <input type="text" placeholder="Category" id="gategory">
+            <button id="submit">Create</button>
+        </div>
+        <!--End the input-->
+
+        <!--start the output-->
+        <div class="output">
+            <div class="search">
+                <input onkeyup="searchdata(this.value)" type="text" id="search" placeholder="Search">
+                <div class="btnsearch">
+                    <button onclick="getsearch(this.id)" id="searchtitle">Search By Title</button>
+                    <button onclick="getsearch(this.id)" id="searchcategory">Search By Category</button>
+                </div>
+            </div>
+            <div id="deleteall">
+          
+            </div>
+            <table>
+
+               <tr>
+                <th>Id</th>
+                <th>Title</th>
+                <th>Price</th>
+                <th>Taxes</th>
+                <th>Ads</th>
+                <th>Discount</th>
+                <th>Total</th>
+                <th>Category</th>
+                <th>Update</th>
+                <th>Delete</th>
+               </tr>
+               <tbody id="tbody">
+
+               </tbody>
+            </table>
+        </div>
+        <!--End the output-->
+
+     </div>
+    <script src="main.js" ></script>
+</body>
+</html>
